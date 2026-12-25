@@ -88,7 +88,7 @@ author_profile: true
 
 <div class="section-heading-row">
   <h2>Docència</h2>
-  <a href="/docencia/">Veure tota la docència i el MOOC →</a>
+  <a href="/docencia/">Veure tota la docència →</a>
 </div>
 
 <div class="home-grid">
@@ -132,7 +132,7 @@ author_profile: true
 
 ---
 
-h2>Política, bloc i trajectòria</h2>
+<h2>Política, bloc i trajectòria</h2>
 
 <div class="home-grid">
   <div class="home-card home-card--accent">
