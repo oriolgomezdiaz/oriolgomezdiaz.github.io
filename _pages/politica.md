@@ -117,28 +117,28 @@ author_profile: true
 
 Aquí aniré recopilant els articles publicats a la revista local i altres reflexions sobre actualitat municipal i serveis públics.
 
-{% assign politica_posts = site.posts | where_exp: "post", "post.categories contains 'politica' or post.categories contains 'opinio'" %}
-
-{% if politica_posts.size > 0 %}
+{% assign te_articles = false %}
 <ul class="pol-article-list">
-  {% for post in politica_posts %}
-    <li>
-      <strong><a href="{{ post.url | relative_url }}">{{ post.title }}</a></strong>
-      <br>
-      <small>
-        {{ post.date | date: "%d/%m/%Y" }}
-        {% if post.venue %} · Publicat a <em>{{ post.venue }}</em>{% endif %}
-      </small>
-      {% if post.excerpt %}
-        <p style="margin: 6px 0 0;">{{ post.excerpt | strip_html | truncatewords: 28 }}</p>
-      {% endif %}
-    </li>
+  {% for post in site.posts %}
+    {% if post.categories contains 'politica' or post.categories contains 'opinio' %}
+      {% assign te_articles = true %}
+      <li>
+        <strong><a href="{{ post.url | relative_url }}">{{ post.title }}</a></strong>
+        <br>
+        <small>
+          {{ post.date | date: "%d/%m/%Y" }}
+          {% if post.venue %} · Publicat a <em>{{ post.venue }}</em>{% endif %}
+        </small>
+        {% if post.excerpt %}
+          <p style="margin: 6px 0 0;">{{ post.excerpt | strip_html | truncatewords: 28 }}</p>
+        {% endif %}
+      </li>
+    {% endif %}
   {% endfor %}
 </ul>
-{% else %}
-<p><em>Aviat començaré a publicar aquí els articles d'opinió de la revista local.</em></p>
-{% endif %}
-
+{% unless te_articles %}
+  <p><em>Aviat començaré a publicar aquí els articles d'opinió de la revista local.</em></p>
+{% endunless %}
 ---
 
 ### Propostes i escolta
