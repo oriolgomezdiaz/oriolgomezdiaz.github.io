@@ -1,0 +1,13 @@
+main:
+  - title: "Inici"
+    url: /
+  - title: "Docència"
+    url: /docencia/
+  - title: "Política i idees"
+    url: /politica/
+  - title: "Bloc"
+    url: /bloc/
+  - title: "CV"
+    url: /cv/
+  - title: "Contacte"
+    url: /contacte/
