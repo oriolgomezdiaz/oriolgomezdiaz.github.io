@@ -1,38 +1,15 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-#
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
-
 main:
   - title: "Inici"
     url: /
-  - title: "Profe DAM"
-    url: /dam/
-    children:
-      - title: "Sistemes Informàtics (SI)"
-        url: /dam/sistemes-informatics/
-      - title: "Digitalització (DAE)"
-        url: /dam/digitalitzacio/
-      - title: "Desenv. Interfícies (DI)"
-        url: /dam/interficies/
-      - title: "Sistemes Gestió (SGE)"
-        url: /dam/sge/
-  - title: "Profe ASIX"
-    url: /asix/
-    children:
-      - title: "Gestió BD (GBD)"
-        url: /asix/gbd/
-      - title: "Admin. SGBD (ASGBD)"
-        url: /asix/asgbd/
+  - title: "Docència"
+    url: /docencia/
   - title: "Projectes"
     url: /projectes-academics/
+  - title: "Idees"
+    url: /politica/
   - title: "Bloc"
     url: /bloc/
-  - title: "MOOC Digitaliza"
-    url: /mooc/
-  - title: "Currículum i Contacte"
+  - title: "CV"
+    url: /cv/
+  - title: "Contacte"
     url: /contacte/

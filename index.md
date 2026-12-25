@@ -1,154 +1,195 @@
 ---
 permalink: /
-title: "Benvinguts al meu Portfoli Digital"
-excerpt: "Professor d'Informàtica (FP) especialitzat en Desenvolupament d'Aplicacions i Administració de Sistemes."
+title: "Oriol Gómez Díaz"
+excerpt: "Enginyer informàtic, docent (FP i ESO), projectes, idees i trajectòria."
 author_profile: true
 ---
 
 <style>
 .home-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 25px; /* Una mica més d'espai entre caixes */
-  margin-top: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+  margin-top: 20px;
 }
 
 .home-card {
   background: #fff;
-  border: 1px solid #e1e4e8;
+  border: 1px solid #d8dee4;
+  border-top: 4px solid #1f4e78;
   border-radius: 8px;
-  padding: 25px;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-  transition: transform 0.2s, box-shadow 0.2s;
+  padding: 22px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 14px;
 }
 
-.home-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+.home-card--accent {
+  border-top-color: #4a5568;
 }
 
 .home-card h3 {
-  margin-top: 0;
-  color: #24292e;
-  border-bottom: 2px solid #f1f8ff;
-  padding-bottom: 10px;
-  font-size: 1.4em;
+  margin: 0;
+  color: #1f2328;
+  font-size: 1.25em;
+}
+
+.home-card p,
+.home-card ul {
+  margin: 0;
 }
 
 .bio-box {
   background-color: #f6f8fa;
-  border-left: 5px solid #0366d6;
+  border-left: 5px solid #1f4e78;
   padding: 20px;
   border-radius: 4px;
-  margin-bottom: 30px;
-  font-size: 1.05em;
+  margin-bottom: 28px;
+  font-size: 1.04em;
   line-height: 1.6;
+}
+
+.section-heading-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 16px;
 }
 
 .tech-badge {
   display: inline-block;
   padding: 5px 12px;
-  margin: 3px;
   border-radius: 15px;
   font-size: 0.85em;
-  font-weight: bold;
-  color: #fff;
+  font-weight: 600;
+  background-color: #eef2f6;
+  color: #1f2328;
+  border: 1px solid #d0d7de;
 }
-.bg-java { background-color: #f89820; }
-.bg-sql { background-color: #00758f; }
-.bg-web { background-color: #e34c26; }
-.bg-db { background-color: #4479a1; }
-.bg-sys { background-color: #333; }
 </style>
 
 <div class="bio-box">
-  <p>Hola! Sóc <strong>Oriol Gómez Díaz</strong>, enginyer tècnic informàtic i professor de Formació Professional en la família d'Informàtica i Comunicacions.</p>
-  
-  <p>Sóc docent per vocació i Enginyer per convicció. Després d'anys al sector privat gestionant projectes tecnològics, CRM i infraestructures, vaig decidir bolcar la meva experiència a l'aula. Actualment imparteixo <strong>ASIX</strong> a l'IEDIB i anteriorment <strong>DAM</strong> al CIFP Pere de Son Gall.</p>
-  
-  <p><em>"El meu camí no ha estat lineal, i això és el que més valor aporta a les meves classes: tinc una visió real del món laboral."</em></p>
+  <p>Hola! Sóc <strong>Oriol Gómez Díaz</strong>, enginyer tècnic informàtic i docent. Després d'anys al sector privat gestionant projectes, sistemes i infraestructures, combino l'aula —des de l'<strong>FP (DAM i ASIX)</strong> fins a <strong>Tecnologia i Digitalització a l'ESO</strong>— amb projectes tècnics i participació en el debat públic.</p>
+  <p><em>Les opinions i textos de l'àmbit polític són estrictament personals i no representen cap centre educatiu.</em></p>
 </div>
 
 ---
 
-## 🚀 Què trobaràs aquí?
-
-Poso a la teva disposició els meus apunts i recursos a l'aula. Els he classificat per Cicle Formatiu. Tria els que vulguis:
+<div class="section-heading-row">
+  <h2>Docència</h2>
+  <a href="/docencia/">Veure tota la docència i el MOOC →</a>
+</div>
 
 <div class="home-grid">
-
-  <div class="home-card" style="border-top: 4px solid #17a2b8;">
-    <h3>💻 CFGS DAM</h3>
-    <p>Recursos per a desenvolupadors d'aplicacions multiplataforma.</p>
-    <ul>
-      <li>Desenvolupament d'Interfícies (UX/UI)</li>
-      <li>Gestió Empresarial (ERPs)</li>
-      <li>Sistemes informàtics</li>
-      <li>Digitalització aplicada al sector productiu</li>
-    </ul>
-    <a href="/dam/" class="btn btn--info btn--large">👉 Recursos DAM</a>
+  <div class="home-card">
+    <div>
+      <h3>CFGS DAM</h3>
+      <p>Recursos per a desenvolupament d'aplicacions multiplataforma.</p>
+      <ul>
+        <li>Desenvolupament d'Interfícies (UX/UI)</li>
+        <li>Sistemes de Gestió Empresarial (ERPs)</li>
+        <li>Sistemes Informàtics i Digitalització</li>
+      </ul>
+    </div>
+    <a href="/dam/" class="btn btn--primary">Recursos DAM</a>
   </div>
 
-  <div class="home-card" style="border-top: 4px solid #28a745;">
-    <h3>📡 CFGS ASIX</h3>
-    <p>Materials per a l'administració de sistemes i bases de dades.</p>
-    <ul>
-      <li>Gestió de Bases de Dades (SQL)</li>
-      <li>Administració de Sistemes Gestors de Bases de Dades</li>
-    </ul>
-    <br>
-    <a href="/asix/" class="btn btn--success btn--large">👉 Recursos ASIX</a>
+  <div class="home-card">
+    <div>
+      <h3>CFGS ASIX</h3>
+      <p>Materials d'administració de sistemes i bases de dades.</p>
+      <ul>
+        <li>Gestió de Bases de Dades (SQL)</li>
+        <li>Administració de SGBD</li>
+      </ul>
+    </div>
+    <a href="/asix/" class="btn btn--primary">Recursos ASIX</a>
   </div>
 
-  <div class="home-card" style="border-top: 4px solid #ffc107;">
-    <h3>🎓 Projectes Acadèmics</h3>
-    <p>Recerca educativa i desenvolupament tècnic universitari.</p>
-    <ul>
-      <li><strong>TFM:</strong> Metodologies àgils i IoT.</li>
-      <li><strong>TFG:</strong> Desenvolupament de programari.</li>
-    </ul>
-    <a href="/projectes-academics/" class="btn btn--warning btn--large">📄 Veure Projectes</a>
+  <div class="home-card">
+    <div>
+      <h3>ESO · Tecnologia i Digitalització</h3>
+      <p>Materials, pràctiques d'aula i cultura digital per a secundària.</p>
+      <ul>
+        <li>Projectes guiats i resolució de problemes</li>
+        <li>Ús responsable i crític de la tecnologia</li>
+      </ul>
+    </div>
+    <a href="/docencia/" class="btn btn--info">Anar a Docència</a>
   </div>
-
-  <div class="home-card" style="border-top: 4px solid #d63384;">
-    <h3>📝 Bloc i Apunts</h3>
-    <p>Articles i reflexions sobre el sector TIC.</p>
-    <ul>
-      <li>Novetats tecnològiques.</li>
-      <li>Curiositats informàtiques.</li>
-    </ul>
-    <a href="/bloc/" class="btn btn--danger btn--large">📰 Llegir el Bloc</a>
-  </div>
-
 </div>
 
 ---
 
-## 🛠️ Stack tecnològic
+<h2>Idees, bloc i trajectòria</h2>
 
-Eines i tecnologies amb les que treballo a l'aula i en projectes:
+<div class="home-grid">
+  <div class="home-card home-card--accent">
+    <div>
+      <h3>Idees</h3>
+      <p>Posicionaments, propostes i reflexions polítiques i de servei públic en format d'articles curts.</p>
+    </div>
+    <a href="/politica/" class="btn btn--dark">Llegir Idees</a>
+  </div>
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
-  <span class="tech-badge bg-java">Java</span>
-  <span class="tech-badge bg-sql">SQL</span>
-  <span class="tech-badge bg-web">HTML5 / CSS3</span>
-  <span class="tech-badge bg-web">Figma</span>
-  <span class="tech-badge bg-db">MySQL</span>
-  <span class="tech-badge bg-db">PostgreSQL</span>
-  <span class="tech-badge bg-db">MongoDB</span>
-  <span class="tech-badge bg-sys">Linux</span>
-  <span class="tech-badge bg-sys">Git</span>
-  <span class="tech-badge bg-sys">Salesforce</span>
-  <span class="tech-badge bg-sys">Odoo</span>
+  <div class="home-card home-card--accent">
+    <div>
+      <h3>Bloc</h3>
+      <p>Apunts tècnics, experiències d'aula i notes sobre el sector TIC.</p>
+    </div>
+    <a href="/bloc/" class="btn btn--info">Llegir el Bloc</a>
+  </div>
+
+  <div class="home-card home-card--accent">
+    <div>
+      <h3>Projectes</h3>
+      <p>Recerca acadèmica (TFM, TFG), aplicacions educatives i iniciatives pròpies.</p>
+    </div>
+    <a href="/projectes-academics/" class="btn btn--warning">Veure Projectes</a>
+  </div>
+
+  <div class="home-card home-card--accent">
+    <div>
+      <h3>CV</h3>
+      <p>Formació, trajectòria enginyera i experiència docent completa.</p>
+    </div>
+    <a href="/cv/" class="btn btn--light">Veure CV</a>
+  </div>
 </div>
 
 ---
 
-### 📬 Contacte
+<h2>Eines i entorns</h2>
 
-Estic sempre obert a col·laboracions i a resoldre dubtes. Contacta'm.
+<div class="tech-stack">
+  <span class="tech-badge">Java</span>
+  <span class="tech-badge">SQL</span>
+  <span class="tech-badge">HTML5 / CSS3</span>
+  <span class="tech-badge">Figma</span>
+  <span class="tech-badge">MySQL</span>
+  <span class="tech-badge">PostgreSQL</span>
+  <span class="tech-badge">MongoDB</span>
+  <span class="tech-badge">Linux</span>
+  <span class="tech-badge">Git</span>
+  <span class="tech-badge">Salesforce</span>
+  <span class="tech-badge">Odoo</span>
+</div>
 
-[<i class="fab fa-linkedin"></i> Pàgina de contacte](_pages/Altres/contacte.md){: .btn .btn--primary .btn--large target="_blank"}  
+---
+
+### Contacte
+
+Obert a col·laboracions, propostes educatives i consultes.
+
+<a href="/contacte/" class="btn btn--primary btn--large"><i class="fas fa-envelope"></i> Pàgina de contacte</a>
