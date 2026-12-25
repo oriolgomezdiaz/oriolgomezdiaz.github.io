@@ -132,15 +132,15 @@ author_profile: true
 
 ---
 
-<h2>Idees, bloc i trajectòria</h2>
+h2>Política, bloc i trajectòria</h2>
 
 <div class="home-grid">
   <div class="home-card home-card--accent">
     <div>
-      <h3>Idees</h3>
+      <h3>Política i idees</h3>
       <p>Posicionaments, propostes i reflexions polítiques i de servei públic en format d'articles curts.</p>
     </div>
-    <a href="/politica/" class="btn btn--dark">Llegir Idees</a>
+    <a href="/politica/" class="btn btn--dark">Llegir Política i idees</a>
   </div>
 
   <div class="home-card home-card--accent">
